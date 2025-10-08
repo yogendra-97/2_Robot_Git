@@ -25,6 +25,7 @@ Open Flipkart
 Login Page
     click element   ${login_button}
     input text    ${ph_no}
+    input text    ${ph_no}      
     click element    ${OTP_button}
 Assertion
     ${Number}=    get value    xpath://*[@id="container"]/div/div[3]/div/div[2]/div/form/div[1]/input
